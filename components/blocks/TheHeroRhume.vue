@@ -44,7 +44,7 @@ a.button {
   position: relative;
   /* transform: translateX(-50%); */
   transition: 250ms;
-  line-height: 1.1;
+  line-height: 1.4;
 
   margin-bottom: 10px;
 }

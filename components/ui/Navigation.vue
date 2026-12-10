@@ -45,7 +45,7 @@
             </li> -->
 
             <li class="dice">
-              <a class="menu1" href="/">Accueil</a>
+              <!-- <a class="menu1" href="/">Accueil</a> -->
             </li>
 
             <li @mouseleave="openMenuDesktopDeuxLeave" class="dice">

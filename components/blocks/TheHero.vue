@@ -12,12 +12,13 @@
               <!-- GMF Prévost
                 Clinique Médecine familiale 0-110 ans -->
               <!-- </h1> -->
+              <!-- <p class="h1-small">Clinique</p> -->
+              <h1 class="">Des solutions<br>à votre quotidien</h1>
+              <br>
+              <p class="h1-small" STYLE="FONT-WEIGHT:800;LETTER-SPACING: 0.455REM;">LE ST-LAURENT</p>
+              <p class="h1-small">Cabinet de Psychologie</p>
 
-              <h1 class="">GMF Prévost</h1>
-              <p class="h1-small"> Clinique
-                de médecine
-                familiale<br>pour
-                0 à 110 ans</p>
+
             </div>
           </div>
         </div>
@@ -28,7 +29,7 @@
 
 <style scoped>
 .h1-small {
-  font-size: 2.5rem;
+  font-size: 1.5rem;
   line-height: 1;
   padding: 0;
   margin: 0;
@@ -38,7 +39,7 @@
   text-align: left;
   font-style: unset;
   line-height: 1.5;
-  margin-top: 20px;
+  margin-top: 0px;
 
 }
 
@@ -57,7 +58,7 @@
   min-height: 900px;
   /* overflow: hidden; */
 
-  background: url('~assets/images/climed-metm.jpg') no-repeat center right;
+  background: url('~assets/images/qui-est-cabinet-psychologue-st-laurent-02-845x684.jpg') no-repeat center right;
   background-size: cover;
   background-color: var(--beige);
   background-color: #fff;

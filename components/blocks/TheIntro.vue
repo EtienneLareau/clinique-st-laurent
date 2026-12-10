@@ -1,16 +1,16 @@
 <template>
   <div class="relative">
-    <img src="~assets/icons/PLA_CliniqueMeresMonde_NormesGraphique_V1_acompleter-3.png" class="flying-logo"></img>
+    <!-- <img src="~assets/icons/PLA_CliniqueMeresMonde_NormesGraphique_V1_acompleter-3.png" class="flying-logo"></img> -->
     <!-- <div class="brown-block"></div> -->
     <article class="grid-2-to-3">
       <div class="center-by-margin">
         <p>
-          La <span style="color:var(--main-pale)">Clinique Médicale Mères & Monde</span> est la première clinique
-          médicale à PRÉVOST. Nous accompagnons
-          les
-          patients, tout au long de leur vie, et ce, dès le tout début avec nos services en obstétrique et pédiatrie, en
-          médecine générale et même en soins palliatifs à domicile.
+          Notre approche consiste à vous aider à trouver des solutions spécifiques aux difficultés que vous pouvez
+          rencontrer dans votre quotidien. Chaque client pris en charge à la clinique est reconnu comme une personne
+          unique et singulière.
         </p>
+        <P>Si vous en ressentez le besoin, vous pourrez aborder tous les domaines de votre vie, tant privée que
+          professionnelle.</P>
         <!-- <p>La clinique Médicale Mères & Monde propose un modèle de pratique dynamique avec une intégration adaptée de la
           pluralité des soins de première ligne. Nous nous distinguons par le principe de "la bonne consultation au bon
           moment avec le bon professionnel".</p>

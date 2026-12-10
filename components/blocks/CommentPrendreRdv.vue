@@ -4,12 +4,14 @@
 
       <div class="team-text row2">
         <div>
-          <h2>PRENDRE RENDEZ-VOUS</h2>
+          <h2>SERVICES OFFERTS</h2>
           <p>
-            Voyez comment vous préparer pour votre premier rendez-vous.
+            Nous proposons un service d'évaluations, de thérapies individuelles, de thérapies de couple, de
+            thérapies familiales et de thérapies de groupes. Aucune référence de médecin n’est nécessaire pour accéder à
+            nos services.
           </p>
           <div class="wrap-button">
-            <a class="team-button" href="/prendre-rendez-vous/">EXPLORER</a>
+            <a class="team-button" href="/">EXPLORER</a>
           </div>
         </div>
 
@@ -23,19 +25,20 @@
 
 <style scoped>
 h2 {
-  font-size: 3rem;
+  font-size: 2.2rem;
   /* text-align: center; */
   /* font-weight: 300; */
   padding-bottom: 20px;
   letter-spacing: 10px;
   text-align: left;
-  color: #333;
+  color: #ebebeb;
+  letter-spacing: 0.2rem;
 }
 
 p {
-  font-size: 2rem;
-  font-weight: 400;
-  color: #333;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #fff;
   margin-bottom: 40px;
   max-width: 500px;
 }
@@ -62,7 +65,7 @@ p {
 }
 
 .bg-img-team {
-  background: url('~assets/images/prendre-rendez-vous.jpeg') no-repeat center center;
+  background: url('~assets/images/cabinet.jpg') no-repeat center center;
   background-size: cover;
   width: 100%;
   height: 100%;
@@ -72,7 +75,7 @@ p {
   display: flex;
   align-items: center;
   padding: 0 2vw 0 4vw;
-  background: var(--main-pale);
+  background: grey;
   /* background-color: #fff; */
 }
 
@@ -92,7 +95,7 @@ p {
   line-height: 1;
   margin: 0;
   transition: 200ms;
-  background-color: var(--main-pale);
+  background-color: grey;
 }
 
 .team-button:active,

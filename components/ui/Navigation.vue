@@ -21,13 +21,13 @@
       <div class="nav-bar">
         <div class="grid-nav">
           <nuxt-link to="/" class="logo-no-bg">
-            <img src="~/assets/images/log.png" alt="" class="gros-logo" role="link"
-              aria-label="Retour au menu principal" />
+            <img src="~/assets/images/logo-menu-cabinet-psychologie-saint-laurent.png" alt="" class="gros-logo"
+              role="link" aria-label="Retour au menu principal" />
           </nuxt-link>
           <ul class="navi">
             <li class="dice home-logo">
               <a href="/" class="logo-wrap-mobile mobile-logo">
-                <img class="fudge-logo" src="~/assets/images/log.png" alt="" />
+                <img class="fudge-logo" src="~/assets/images/logo-menu-cabinet-psychologie-saint-laurent.png" alt="" />
               </a>
 
             </li>
@@ -45,16 +45,22 @@
             </li> -->
 
             <li class="dice">
-              <!-- <a class="menu1" href="/">Accueil</a> -->
+              <a class="menu1" href="/">Accueil</a>
             </li>
 
-            <li @mouseleave="openMenuDesktopDeuxLeave" class="dice">
+            <li class="dice">
+              <a class="menu1" href="/">Qui sommes Nous</a>
+            </li>
+
+            <li class="dice">
+              <a class="menu1" href="/">Services offerts</a>
+            </li>
+
+            <!-- <li @mouseleave="openMenuDesktopDeuxLeave" class="dice">
               <button @click="openMenuDesktopDeux" @keyup="openMenuDesktopDeux" class="less-height menu2">
-                <!-- <img class="float-plus" src="~/assets/icons/plus-solid.svg" alt=""> -->
+
                 Qui sommes nous
-                <!-- <svg class="arrow-second" aria-hidden="true" width="16" height="16">
-                  <use xlink:to="#arrow" />
-                </svg> -->
+
               </button>
               <ul class="dropdown menu-desktop-deux">
                 <li class="drop firstdrop">
@@ -78,20 +84,18 @@
                   </a>
                 </li>
               </ul>
-            </li>
+            </li> -->
 
-            <li class="dice">
+            <!-- <li class="dice">
               <a href="/travaillez-avec-nous/" class="menu4">Travaillez avec nous</a>
-            </li>
+            </li> -->
 
 
-            <li @mouseleave="openMenuDesktopUnLeave" class="dice">
+            <!-- <li @mouseleave="openMenuDesktopUnLeave" class="dice">
               <button @click="openMenuDesktopUn" @keyup="openMenuDesktopUn" class="less-height-deux menu3">
-                <!-- <img class="float-plus" src="~/assets/icons/plus-solid.svg" alt=""> -->
+                
                 Nos services
-                <!-- <svg class="arrow-first" aria-hidden="true" width="16" height="16">
-                  <use xlink:to="#arrow" />
-                </svg> -->
+               
               </button>
               <ul class="dropdown menu-desktop-un">
                 <li class="drop firstdrop">
@@ -115,7 +119,7 @@
                   </a>
                 </li>
               </ul>
-            </li>
+            </li> -->
 
             <!-- 
             <li class="dice">
@@ -123,12 +127,12 @@
             </li> -->
 
             <li class="dice">
-              <a href="/contactez-nous/" class="menu4">Contact</a>
+              <a href="/" class="menu4">Contact</a>
             </li>
 
             <li class="dice">
               <div class="gorendezvous-butto bender">
-                <a id="gobutton" class="menu-button" href="/prendre-rendez-vous/">PRENEZ
+                <a id="gobutton" class="menu-button" href="/">PRENEZ
                   RENDEZ-VOUS</a>
               </div>
               <div class="ligne-mobile"></div>
@@ -397,13 +401,15 @@ svg {
 }
 
 .navigation-wrap {
-  border-top: 7px solid var(--main-pale);
+  border-top: 7px solid grey;
   /* box-shadow: 0 0.15em 0.25em rgb(0 0 0 / 15%); */
   position: relative;
   z-index: 50000;
   background-color: var(--beige);
   background-color: var(--fond);
   background-color: #fff;
+  margin-bottom: 10px;
+  padding-top: 10px;
 
 }
 
@@ -456,7 +462,7 @@ a {
 }
 
 .bender {
-  background-color: var(--main-dark-2);
+  background-color: grey;
   padding: 13px 6px 16px;
   font-family: var(--sophia) !important;
   font-weight: 500 !important;
@@ -1006,7 +1012,7 @@ i {
 
 
   .bender {
-    background-color: var(--main-dark-2);
+    background-color: grey;
     padding: 13px 0px 16px;
     margin-left: 5px;
     font-family: var(--sophia) !important;

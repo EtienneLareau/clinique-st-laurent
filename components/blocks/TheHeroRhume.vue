@@ -13,11 +13,12 @@
                 Clinique Médecine familiale 0-110 ans -->
               <!-- </h1> -->
 
-              <h1 class="">Besoin d'un coup de main avec les virus hivernaux ?</h1>
-              <p class="h1-small">Apprenez à vous soigner efficacement à la maison.</p>
+              <h1 class="">Pour les résidents de la région d'Halifax</h1>
+              <p class="h1-small">Bénéficiez d'un service de consultation virtuelle, directement depuis le confort de
+                votre foyer. </p>
               <div>
-                <a href="https://sante.quebec/hiver/adultes.html" class="button">Pour les adultes</a>
-                <a href="https://sante.quebec/hiver/enfants.html" class="button">Pour les enfants</a>
+                <a href="/" class="button">Réserver une consultation virtuelle à domicile</a>
+                <!-- <a href="/" class="button">Pour les enfants</a> -->
               </div>
             </div>
           </div>
@@ -30,6 +31,7 @@
 <style scoped>
 a.button {
   background-color: var(--main-pale);
+  background-color: grey;
   padding: 20px 20px;
   font-weight: 700;
   color: #000;
@@ -81,7 +83,7 @@ a.button:focus {
   min-height: 900px;
   /* overflow: hidden; */
 
-  background: url('~assets/images/sneeze.jpg') no-repeat center center;
+  background: url('~assets/images/halifax.jpg') no-repeat center center;
   background-size: cover;
   background-color: var(--beige);
   background-color: #fff;

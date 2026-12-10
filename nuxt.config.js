@@ -15,14 +15,15 @@ export default {
       lang: 'fr-CA',
     },
 
-    title: 'Mères et Monde | Clinique médicale à Prévost',
+    title: 'Clinique Le St-Laurent | Cabinet de Psychologie',
     meta: [
       { charset: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       {
         hid: 'description',
         name: 'description',
-        content: 'Clinique médicale Mères et Monde',
+        content:
+          "Le Saint-Laurent – Cabinet de Psychologie regroupe des professionnels membres d'ordres reconnus (psychologues, nutritionnistes, conseillers en orientation, travailleurs sociaux) offrant des évaluations et des thérapies individuelles, de couple, familiales ou de groupe pour adolescents, adultes et aînés, sans référence médicale et avec reçus pour assurances",
       },
       { name: 'theme-color', content: '#333333' },
       { name: 'msapplication-TileColor', content: '#2b5797' },

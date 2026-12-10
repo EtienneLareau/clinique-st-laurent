@@ -14,7 +14,7 @@
     <main>
       <nuxt />
     </main>
-    <Attention />
+    <!-- <Attention /> -->
     <footer>
       <FooBar />
       <!-- <FooterBar /> -->

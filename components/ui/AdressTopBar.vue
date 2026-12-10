@@ -4,11 +4,11 @@
     <div class="ban-cnt">
       <div>
         <p class="first"> <a rel="noopener noreferrer" target="_blank"
-            href="https://www.google.com/maps/place/2432+Bd+du+Cur%C3%A9-Labelle,+Pr%C3%A9vost,+QC+J0R+1T0/@45.8202137,-74.0471195,17z/data=!3m1!4b1!4m6!3m5!1s0x4ccf2d7f664dc8f9:0xf9c378cf26126766!8m2!3d45.8202137!4d-74.0471195!16s%2Fg%2F11vpy4d6b9?entry=ttu">2432
-            Boulevard Curé-Labelle, Prévost, J0R
-            1T0
-            <img src="~assets/icons/location-dot.svg" alt=""></a> | <a href="tel:579-995-0789">579-995-0789</a>| <a
-            href="http://gmfmem.portail.medfarsolutions.com/" style="padding-right:0;">Portail patient</a> </p>
+            href="https://www.google.com/maps/place/1010+Rue+Saint-Laurent+O/@45.5251254,-73.5130813,17z/data=!4m7!3m6!1s0x4cc91b156f18786b:0x47d71a5478086a27!4b1!8m2!3d45.525163!4d-73.5131349!16s%2Fg%2F11bzzwdlwq?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D">1010,
+            rue Saint-Laurent Ouest
+            Longueuil (Québec) J4K 1C8
+            <img src="~assets/icons/location-dot.svg" alt=""></a> | <a href="/">450-800-1752</a>| <a href="/"
+            style="padding-right:0;">Portail patient</a> </p>
         <!-- <div class="mid-line"></div> -->
         <!-- <p>Appelez dès maintenant pour céduler un rendez-vous</p> -->
       </div>
@@ -38,7 +38,7 @@ img {
 }
 
 .borderland {
-  background-color: var(--main);
+  background-color: #000;
   position: relative;
   z-index: 100;
   /* margin-top: -2px; */

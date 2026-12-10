@@ -2,15 +2,15 @@
   <div class="bg" id="foo">
     <div class="content-wrap">
       <div>
-        <img src="~assets/images/PLA_logo_MeresMonde_Logo_renverse_blanc.png" alt="">
+        <img src="~assets/images/logo-menu-cabinet-psychologie-saint-laurent.png" alt="">
       </div>
       <div class="grid-foo">
         <div>
           <h3>Liens rapides</h3>
-          <a href="/qui-sommes-nous/l-equipe/">L'équipe</a>
-          <a href="/contactez-nous/">Nous trouver</a>
-          <a href="/prendre-rendez-vous/">Prendre rendez-vous</a>
-          <a href="/nos-services/suivi-de-grossesse/">Suivi de grossesse</a>
+          <a href="/">Clinique Le St-Laurent</a>
+          <a href="/">Nous trouver</a>
+          <a href="/">Prendre rendez-vous</a>
+          <a href="/">Nos services</a>
 
           <!-- <a href="">Urgence</a> -->
           <!-- <a href="https://www.uniprix.com/fr/succursales/blanchette-nicolas-drummondville" rel="noopener noreferrer"
@@ -32,15 +32,15 @@
           <h3>
             Contact
           </h3>
-          <p>Clinique Médicale Mères & Monde </p>
+          <p>Clinique Le St-Laurent</p>
           <p>
-            2432 Boulevard Curé-Labelle</p>
+            1010, rue Saint-Laurent Ouest</p>
           <p>
-            Prévost, Qc</p>
+            Longueuil (Québec)</p>
           <p>
-            J0R 1T0</p><br>
-          <a href="tel:579-995-0789">Téléphone: 579-995-0789</a>
-          <a href="tel:450-500-0776">Télécopieur: 450-500-0776</a>
+            J4K 1C8</p><br>
+          <a href="tel:450-800-1752">Téléphone: 450-800-1752</a>
+          <a href="">Télécopieur: 450-800-1752</a>
           <!-- <a class="desktop" href="">bonjour@CMMM.ca</a> -->
           <!-- <a class="mobile" href="">ECRIVEZ-NOUS 👋🏼</a> -->
           <!-- <div class="social">
@@ -105,7 +105,8 @@ a:hover {
 
 img {
   width: 100%;
-  max-width: 400px;
+  max-width: 200px;
+  filter: invert(100%) brightness(150%);
   /* filter: brightness(130%); */
 }
 
@@ -132,6 +133,7 @@ img {
 
 .bg {
   background-color: var(--very-dark);
+  background-color: #000;
 }
 
 .content-wrap {

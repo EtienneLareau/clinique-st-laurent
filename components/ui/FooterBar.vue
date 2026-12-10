@@ -4,13 +4,12 @@
       <div class="copyright">
 
         <p class="copytxt">
-          <a href="/politique-de-confidentialite/">Politique de confidentialité</a> | <a
-            href="/conditions-d-utilisation/">Conditions d'utilisation</a> | <a
-            href="/violence-verbale-tolerance-zero/">Violence verbale : TOLÉRENCE ZÉRO</a>
+          <a href="/">Politique de confidentialité</a> | <a href="/">Conditions d'utilisation</a> | <a href="/">Violence
+            verbale : TOLÉRENCE ZÉRO</a>
           <!-- | <a href="/medias/">Médias</a> -->
         </p>
         <p class="copytxt pale">
-          Clinique Médicale Mères & Monde - Tous droits réservés
+          Clinique Le St-Laurent - Tous droits réservés
         </p>
       </div>
     </div>
@@ -72,6 +71,7 @@ export default {}
 <style scoped>
 .full-btm {
   background-color: var(--very-dark);
+  background-color: #000;
   width: 100%;
   /* padding: 0px 0 40px; */
   margin-bottom: -10px;
@@ -106,6 +106,7 @@ a {
 p,
 a {
   color: var(--main-dark-2);
+  color: grey;
   font-size: 0.8rem !important;
   text-decoration: none;
   /* font-size: 1rem !important; */

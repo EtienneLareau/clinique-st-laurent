@@ -1203,6 +1203,7 @@ i {
     height: 100%;
     opacity: 0;
     background: #f4f7f9;
+    background: #fff;
     margin: 0 0 0 0;
     padding: 0 0 0 0;
     overflow-y: scroll;

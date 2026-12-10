@@ -36,13 +36,15 @@ a.button {
   font-weight: 700;
   color: #000;
   color: #fff;
-  border-radius: 3px;
+  border-radius: 2px;
+  border: 1px solid #fff;
   /* text-align: center; */
   display: inline-block;
   /* left: 50%; */
   position: relative;
   /* transform: translateX(-50%); */
   transition: 250ms;
+  line-height: 1.1;
 
   margin-bottom: 10px;
 }

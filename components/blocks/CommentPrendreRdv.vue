@@ -144,6 +144,7 @@ p {
     margin: 0;
     transition: 200ms;
     background-color: var(--main-pale);
+    background-color: grey;
   }
 }
 

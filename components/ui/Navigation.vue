@@ -1091,7 +1091,7 @@ i {
     position: relative;
     margin-top: 4px;
     margin-bottom: 30px;
-    width: 130px;
+    width: 100px;
     height: auto;
     /* aspect-ratio: 81/23; */
   }

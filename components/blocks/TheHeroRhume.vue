@@ -14,7 +14,7 @@
               <!-- </h1> -->
 
               <h1 class="">Pour les résidents de la région d'Halifax</h1>
-              <p class="h1-small">Bénéficiez d'un service de consultation virtuelle, directement depuis le confort de
+              <p class="h1-small">Bénéficiez d'un service de consultation virtuel, directement depuis le confort de
                 votre foyer. </p>
               <div>
                 <a href="/" class="button">Réserver une consultation virtuelle à domicile</a>

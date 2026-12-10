@@ -1,0 +1,443 @@
+:root {
+  --blue: #113b62;
+  --bleu: #113b62;
+  --pale-blue: #b9dfff;
+  --pale-bleu: #b9dfff;
+  --orange: #fe8f1d;
+  --orange-fade: #fcd4aa;
+  --peach: #fcd4aa;
+  --grey: #a7a19a;
+  --text-grey: #423f3c;
+  --quebec: #095797;
+
+  --wide: 85%;
+  --main: #113b62;
+  --main-pale: #f48d25;
+  --main-dark-2: #f48d25;
+  --main-pale-2: #f48d25;
+  --ligne-pale: #fbdcbc;
+  --beige: #e5dcd2;
+  --bleu: #f48d25;
+  /* Non-Official */
+  --hover: #333333;
+  --main-bg: #eef7f0;
+  --main-grey: #424242;
+  --pale-grey: #e7e7e7;
+  --dark: #2c6c4e;
+  --dark-brown: #6b452d;
+  --very-dark: #140e09;
+  --fond: #5fbd751d;
+  /* Official */
+  --audrey-normal: 'Audrey-Normal', sans-serif;
+  --audrey-medium: 'Audrey-Medium', sans-serif;
+  --audrey-bold: 'Audrey-Bold', sans-serif;
+  --mont: 'montserrat', sans-serif;
+  /* Non-Official */
+  --font: 'ivypresto-display', serif;
+  --sophia: 'sofia-pro', sans-serif;
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.5s;
+}
+.page-enter,
+.page-leave-to {
+  opacity: 0;
+}
+
+@font-face {
+  font-family: 'Bahagia';
+  src: local('Bahagia'), url(~assets/fonts/Bahagia.otf) format('opentype'),
+    url(~assets/fonts/Bahagia.ttf) format('truetype');
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+li,
+small,
+blockquote,
+button,
+label,
+input,
+textarea,
+a {
+  font-family: montserrat, sans-serif;
+  font-style: normal;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  /* font-family: "Bahagia"; */
+}
+
+h3,
+h4 {
+  font-weight: 400;
+}
+
+h5,
+h6,
+p,
+span,
+li,
+small,
+blockquote,
+a {
+  font-weight: 400;
+  font-size: 1.15rem;
+}
+
+h2 {
+  font-size: 3.5vmin;
+  color: var(--orange);
+  font-weight: 600;
+  /* font-weight:700; */
+  /* padding: 0px 60px 10px 0; */
+  /* border-bottom: 3px solid var(--blue); */
+  margin-bottom: 30px;
+  /* display: inline-block; */
+  font-family: montserrat, sans-serif;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  /* letter-spacing: 0.2px; */
+  color: var(--text-grey);
+  line-height: 1.58;
+  font-weight: 500;
+  display: block;
+}
+/* 
+img {
+  display: block;
+  width: 100%;
+} */
+
+/* 
+li {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  letter-spacing: 0.2px;
+  color: var(--text-grey);
+  line-height:1.58;
+  font-weight:400;
+  list-style-type: none;
+}
+.list > li::before {
+  content: "";
+  background-image: url('~assets/icons/PLA_CliniqueMeresMonde_NormesGraphique_V1_acompleter-3.png');
+  background-size: contain;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  position: relative;
+  top: 0.1rem;
+  margin-right: 0.2rem;
+  margin-left:-1.5em;
+}
+
+ul > li {
+
+}
+
+ul > li > ul {
+  margin-top:30px;
+}
+
+ul > li > ul > li {
+list-style-type: disc;
+color: var(--orange);
+font-weight:500;
+} */
+
+.to-the-right-grid {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 6rem;
+  width: 90%;
+  margin: 0 auto;
+  padding: 200px 25px 125px;
+}
+
+.to-the-left-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 6rem;
+  width: 90%;
+  margin: 0 auto;
+  padding: 200px 25px 125px;
+}
+
+button {
+  background: var(--orange);
+  transition: background ease 0.25s;
+  border-radius: 5px;
+  display: inline-block;
+  border: none;
+  font-weight: bold;
+  padding: 0.55rem 1.1rem;
+  margin: 0;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-align: center;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+button:hover {
+  background: var(--grey);
+}
+button:focus {
+  outline: none;
+  /* outline-offset: -4px; */
+}
+
+.page-wrap {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 1280px; /* was 1180px till 22-04-2024 */
+  padding: 100px 5vw;
+  /* background-color: var(--main-bg); */
+}
+
+.page-wrap h2 {
+  color: var(--main);
+  font-size: 1.7rem;
+  padding: 0 0 1.5rem;
+  text-decoration-line: underline;
+  text-decoration-color: #f48d253a;
+  text-decoration-skip: edges;
+}
+
+.page-wrap h3 {
+  color: var(--main);
+  font-size: 2rem;
+  padding: 30px 0 20px;
+
+  font-weight: 400;
+}
+
+.page-wrap p,
+.page-wrap li {
+  font-size: 1.35rem;
+  line-height: 1.6;
+  padding: 0 0 1rem;
+  max-width: 800px;
+}
+
+.page-wrap li {
+  padding-bottom: 20px;
+}
+/* 
+.page-wrap li::marker {
+  color: var(--main-dark-2);
+} */
+
+.masthead {
+  position: relative;
+  width: 100%;
+  /* max-width:1840px; */
+  padding: 0 0;
+  height: calc(40vh - 151px);
+  /* if you don't want it to take up the full screen, reduce this number */
+  min-height: 400px;
+  /* overflow: hidden; */
+
+  background: url('~assets/images/travailleusesociale.jpg') no-repeat center;
+  background-size: cover;
+}
+
+.wrap-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--mont);
+  font-weight: 600;
+  font-size: 4.8rem;
+  color: #fff;
+  width: 100%;
+  text-align: center;
+}
+
+.box-wrapee {
+  padding: 100px;
+}
+
+.paragraph {
+  margin-top: 50px !important;
+}
+
+.flying-logo {
+  position: absolute !important;
+  rotate: 10deg;
+  width: 20%;
+  max-width: 20%;
+  height: auto;
+  max-height: auto;
+  left: auto;
+  right: 10%;
+  bottom: 2%;
+  opacity: 0.1;
+}
+
+@media only screen and (max-width: 1450px) {
+  p,
+  li,
+  a {
+    font-size: 1.1rem;
+    /* margin-bottom: 21px; */
+    /* letter-spacing: 0.1px; */
+    /* color: var(--text-grey); */
+    line-height: 1.5;
+    font-weight: 500;
+  }
+}
+
+@media only screen and (max-width: 1165px) {
+  h2 {
+    font-size: 3.5vmin;
+    color: var(--orange);
+    font-weight: 600;
+    /* font-weight:700; */
+    /* padding: 0px 60px 10px 0; */
+    /* border-bottom: 3px solid var(--blue); */
+    margin-bottom: 15px;
+    /* display: inline-block; */
+    font-family: montserrat, sans-serif;
+  }
+  p,
+  li,
+  a {
+    font-size: 1.1rem;
+    /* margin-bottom: 21px; */
+    /* letter-spacing: 0.1px; */
+    color: var(--text-grey);
+    line-height: 1.5;
+    font-weight: 500;
+  }
+}
+
+@media only screen and (max-width: 990px) {
+  .masthead {
+    position: relative;
+    width: 100%;
+    /* max-width:1840px; */
+    padding: 0 0;
+    height: calc(40vh - 151px);
+    /* if you don't want it to take up the full screen, reduce this number */
+    min-height: 200px;
+    /* overflow: hidden; */
+
+    background: url('~assets/images/travailleusesociale.jpg') no-repeat center;
+    background-size: cover;
+  }
+
+  .wrap-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--mont);
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: #fff;
+    width: 95%;
+    text-align: center;
+  }
+
+  .box-wrapee {
+    padding: 100px;
+  }
+
+  .paragraph {
+    margin-top: 30px !important;
+  }
+}
+
+@media only screen and (max-width: 620px) {
+  h2 {
+    font-size: 1.4rem;
+    /* color: var(--orange); */
+    /* font-weight:700; */
+    /* padding: 0px 10px 20px 0; */
+    /* border-bottom: 3px solid var(--blue); */
+    /* margin-bottom: 30px; */
+    /* display: inline-block; */
+    font-family: montserrat, sans-serif;
+  }
+
+  p,
+  a,
+  span {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    /* letter-spacing: 0.1px; */
+    color: var(--text-grey);
+    line-height: 1.45;
+    /* font-weight: 400; */
+  }
+  button {
+    font-size: 0.85rem;
+    padding: 0.55rem 0.8rem;
+  }
+}
+
+/* 
+@media only screen and (min-width: 500px) {
+  h1.title {
+    font-size: 4em;
+  }
+}
+
+h2.subtitle {
+  font-weight: 300;
+  font-size: 2em;
+  word-spacing: 5px;
+  padding-bottom: 40px;
+}
+
+@media only screen and (min-width: 500px) {
+  h2.subtitle {
+    font-size: 3em;
+  }
+}
+
+a {
+  color: inherit;
+}
+
+a:active {
+  color: #3987d9;
+}
+
+button {
+  border: none;
+  display: inline-block;
+  appearance: none;
+  color: #000;
+  background-color: #fff;
+  padding: 0.25em 0.5em;
+  margin: 0 0.25em;
+  border: 2px solid #000;
+  outline: none;
+}
+
+button:active {
+  background-color: #000;
+  color: #fff;
+} */

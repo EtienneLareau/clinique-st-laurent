@@ -1,0 +1,8 @@
+/*
+ X-Frame-Options: DENY
+ X-XSS-Protection: 1; mode=block
+ Referrer-Policy: no-referrer
+ X-Content-Type-Options: nosniff
+ Permissions-Policy: geolocation=(self "https://cliniquemeresetmonde.ca/"), microphone=(), accelerometer=(), ambient-light-sensor=(),  autoplay=(), camera=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), speaker=(), usb=(), vibrate=(), vr=()
+
+ 

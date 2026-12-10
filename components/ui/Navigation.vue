@@ -142,13 +142,13 @@
 
 
                 <a style="line-height:1.4;" rel="noopener noreferrer" target="_blank"
-                  href="https://www.google.com/maps/place/2432+Bd+du+Cur%C3%A9-Labelle,+Pr%C3%A9vost,+QC+J0R+1T0/@45.8202137,-74.0471195,17z/data=!3m1!4b1!4m6!3m5!1s0x4ccf2d7f664dc8f9:0xf9c378cf26126766!8m2!3d45.8202137!4d-74.0471195!16s%2Fg%2F11vpy4d6b9?entry=ttu">
-                  2432 Boulevard Curé-Labelle <br>
+                  href="https://www.google.com/maps/place/1010+Rue+Saint-Laurent+O/@45.5251254,-73.5130813,17z/data=!4m7!3m6!1s0x4cc91b156f18786b:0x47d71a5478086a27!4b1!8m2!3d45.525163!4d-73.5131349!16s%2Fg%2F11bzzwdlwq?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D">
+                  1010, rue Saint-Laurent Ouest <br>
 
-                  Prévost, (Qc)<br>
-                  J0R 1T0<img class="fat" src="~assets/icons/location-dot.svg" alt=""></a>
-                <a href="tel:579-995-0789">Tél: 579-995-0789</a>
-                <a href="">Fax: 450-500-0776</a>
+                  Longueuil (Québec)<br>
+                  J4K 1C8<img class="fat" src="~assets/icons/location-dot.svg" alt=""></a>
+                <a href="tel:450-800-1752">Tél: 450-800-1752</a>
+                <a href="">Fax: 450-800-1752</a>
                 <!-- <a href="email:info@cliniquemeresetmonde.ca">info@cliniquemeresetmonde.ca</a> -->
                 <a style="color: var(--main) !important; font-weight:700;"
                   href="http://gmfmem.portail.medfarsolutions.com/">Portail
@@ -1147,7 +1147,7 @@ i {
 
 
   .gros-logo {
-    width: 130px;
+    width: 100px;
     vertical-align: bottom;
     display: inline;
     margin: 0px 0;

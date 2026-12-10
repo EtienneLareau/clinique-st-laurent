@@ -75,7 +75,7 @@ p {
   display: flex;
   align-items: center;
   padding: 0 2vw 0 4vw;
-  background: grey;
+  background: rgb(181, 181, 181);
   /* background-color: #fff; */
 }
 
@@ -212,10 +212,10 @@ p {
 
 @media only screen and (max-width: 620px) {
   P {
-    font-size: 0.9rem;
+    font-size: 1.1rem;
     max-width: auto;
-    margin-bottom: 26px;
-    line-height: 1.6;
+    margin-bottom: 36px;
+    line-height: 1.7;
   }
 }
 </style>

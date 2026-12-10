@@ -191,7 +191,7 @@ p {
     display: block;
     /* align-items: center; */
     padding-left: 4vw;
-    background: #fff9f3;
+    background: #c3c3c3;
   }
 
 
@@ -202,9 +202,9 @@ p {
 
   .team-button {
     font-size: 0.9rem;
-    padding: 10px 19px 10px;
+    padding: 11px 19px 10px;
     letter-spacing: 0;
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: 0px;
   }
 }

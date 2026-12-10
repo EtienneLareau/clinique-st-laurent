@@ -219,6 +219,15 @@ span {
     padding: 0;
   }
 
+  .shadow-ninja {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(90deg, #000000ad, #00000049);
+  }
+
 
   .bottom-wrap {
     gap: 0.6rem;

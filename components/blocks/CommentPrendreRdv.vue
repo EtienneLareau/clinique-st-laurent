@@ -7,7 +7,8 @@
           <h2>SERVICES OFFERTS</h2>
           <p>
             Nous proposons un service d'évaluations, de thérapies individuelles, de thérapies de couple, de
-            thérapies familiales et de thérapies de groupes. Aucune référence de médecin n’est nécessaire pour accéder à
+            thérapies familiales et de thérapies de groupes. Aucune référence d'un médecin n’est nécessaire pour accéder
+            à
             nos services.
           </p>
           <div class="wrap-button">

@@ -194,6 +194,7 @@ img {
   img {
     width: 100%;
     max-width: 200px;
+    filter: invert(100%) brightness(150%);
     /* filter: brightness(170%); */
   }
 

@@ -211,8 +211,8 @@ p {
 
 @media only screen and (max-width: 620px) {
   P {
-    font-size: 1rem;
-    max-width: 300px;
+    font-size: 0.9rem;
+    max-width: auto;
     margin-bottom: 26px;
     line-height: 1.6;
   }

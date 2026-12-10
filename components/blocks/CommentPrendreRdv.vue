@@ -188,10 +188,9 @@ p {
   }
 
   .team-text {
-    padding: 30px 0 60px;
+    padding: 30px 20PX 60px 20PX;
     display: block;
     /* align-items: center; */
-    padding-left: 4vw;
     background: #c3c3c3;
   }
 

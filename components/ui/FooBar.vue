@@ -193,7 +193,7 @@ img {
 
   img {
     width: 100%;
-    max-width: 200px;
+    max-width: 80px;
     filter: invert(100%) brightness(150%);
     /* filter: brightness(170%); */
   }
